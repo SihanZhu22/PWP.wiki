@@ -249,7 +249,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-
+Facebook Graph API has limited support for Facebook Events. Events can be read but not published, deleted or updated with the API.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
