@@ -204,9 +204,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
-The API can be used in a website, e.g. a student guild, to show an event calendar and also add the guild's events to the event system. The website makes an API call to get the events. There can also be a form to submit new events to the system in which case the events are added in the website admin panel so the users signs in to the website but not to the event system. The event system shows the website as the event creator.
+The API can be used in a website, e.g. a student guild, to show an event calendar and also add the guild's events to the event system. The website makes an API call to get the events. There can also be a form to submit new events to the system.
 
-Another use case is a mobile application which shows all events and can be used to manage them. The user can sign up with their email address or sign in, control notification settings, enter their location, follow organizations, view event details and photos and submit events.
+Another use case is a mobile application which shows all events and can be used to manage them. This application would use all features that will be implemented in the API: viewing, filtering and creating events and editing event details.
 
 
 ## Related work
