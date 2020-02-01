@@ -144,6 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
+
 Functions:
 * At the beginning, users choose the different faculty, guilds and student organizations (e.g. ESN, NISO) that they want to follow.
 * Users can see fun events, like parties, as well as academic events of the chosen organizations.
