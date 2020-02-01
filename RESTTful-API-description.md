@@ -248,11 +248,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ---
 
 
-
 :pencil2: *Write here your text*
 
-The selected API is similar or related to the project topic:
-Our selected API are facebook's Grap API and Google Calendar API, where the user is able to create events and other people are able to see the event and whether they want to join or not. For the  Facebook's Grap API, it is related to our project by having a similar structure. For the Google Canlendar API, it is related to our project by having the similar resources.  In the FaceBook Graph API has limited support for FaceBook Events. Events can be read but not publised, deleted or updated with the API. In the Google Calendar API the user is able to create and delete calendars, and can also retrieve or set global properties shared across all users with access to a calendar. This API also provide to support for the notification and remainders.
+Our selected API are Facebook's Graph API and Google Calendar API. Facebook's Graph API is related to our project by having similar use cases but our API provides more features. For the Google Calendar API, it is related to our project by having the similar resources.
+
+Facebook Graph API has limited support for Facebook Events. Events can be read but not published, deleted or updated with the API. In Google Calendar API, the user is able to create events and other people are able to see the event and whether they want to join or not.
+
+In the Google Calendar API, the user is also able to create and delete calendars, and retrieve or set global properties shared across all users with access to a calendar. This API also provides support for notifications and remainders.
+
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
