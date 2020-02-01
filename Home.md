@@ -1,9 +1,9 @@
 |**Programmable Web Project** <br/>   *Spring 2020*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
+|**Project title** |Events API|                       
+|Author 1 name| Mirko Kopsa|                 
+|Author 2 name| Xin Shu  |                
+|Author 3 name| Sihan Zhu        |                   
 |Author 4 name|         |                               
-|Evaluation mode |      |                   
+|Evaluation mode | Six deadlines  |                   
