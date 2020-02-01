@@ -4,6 +4,5 @@
 |**Project title** |Events API|                       
 |Author 1 name| Mirko Kopsa|                 
 |Author 2 name| Xin Shu  |                
-|Author 3 name| Sihan Zhu        |                   
-|Author 4 name|         |                               
+|Author 3 name| Sihan Zhu        |                                              
 |Evaluation mode | Six deadlines  |                   
