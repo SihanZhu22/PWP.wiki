@@ -256,13 +256,14 @@ Facebook Graph API has limited support for Facebook Events. Events can be read b
 
 In the Google Calendar API, the user is also able to create and delete calendars, and retrieve or set global properties shared across all users with access to a calendar. This API also provides support for notifications and remainders.
 
+[Magic Embeds](https://wordpress.org/plugins/wp-embed-facebook/) is a WordPress plugin that uses the Facebook Graph API to show events in websites that use Wordpress and have the plugin installed. The default Windows 10 Calendar application has full Google Calendar integration so it's safe to assume it uses the publicly available Google Calendar API to provide these functionalities.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview|Mirko|0.15 h| 
+|Main Concepts and Relations|Sihan|| 
+|API uses||0.15 h| 
+|Related work|Xin Shu|| 
+|Team work|Everyone|0.5 h|
