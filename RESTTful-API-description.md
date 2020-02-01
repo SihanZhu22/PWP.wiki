@@ -144,7 +144,23 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
+Functions:
+* At the beginning, users choose the different faculty, guilds and student organizations (e.g. ESN, NISO) that they want to follow.
+* Users can see fun events, like parties, as well as academic events of the chosen organizations.
+* Sends notifications to user for new events.
+* Users can check the distance from their locations to location of the event.
+* Users can hit “Interested” or “Join”, and the system shows the number of people interested or joining, just like Facebook, except that you can’t see whether your friends are interested.
 
+Entities:
+1. User:
+* Name
+* Following
+* Email (as the username)
+* Notification settings: On/Off, Whether to send an notifying email for new events)
+* Current location
+2. Web resources
+* Organization information: name, description, photos...
+* Event details : Location, time, tickets, etc.
 
 
 ## API uses
