@@ -162,7 +162,8 @@ Entities:
 2. Web resources
 * Organization information: name, description, photos...
 * Event details : Location, time, tickets, etc.
-![](https://ibb.co/tKB65Cc)
+
+![](https://i.ibb.co/dMBvyK6/Untitled-Diagram.png)
 
 ## API uses
 ---
