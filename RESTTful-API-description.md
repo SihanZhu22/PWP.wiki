@@ -263,7 +263,7 @@ In the Google Calendar API, the user is also able to create and delete calendars
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Overview|Mirko|0.15 h| 
-|Main Concepts and Relations|Sihan|0.5h| 
+|Main Concepts and Relations|Sihan|0.5 h| 
 |API uses|Mirko|0.15 h| 
 |Related work|Xin Shu|0.5 h| 
 |Team work|Everyone|0.5 h|
