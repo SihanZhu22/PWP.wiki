@@ -93,9 +93,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-The Events API collects all interesting events for University of Oulu students in one place. A new event can be created using the API in addition to viewing all events. Events can be integrated e.g. to student guild websites. Event details include event name, description, date and location.
+The Events API collects all interesting events for University of Oulu students in one place. A new event can be created using the API in addition to viewing all events. Events can be integrated e.g. to student guild websites. Event details include event name, description, date and location. Event details can be also edited afterwards and displayed events can be filtered to show only the events relevant for the user.
 
-Currently, events are stored in different guilds' websites and the university's official communication channels. Using one place helps to keep track of all events at the university.
+Currently, events are stored in different guilds' websites and the university's official communication channels. Using one place helps to keep track of and manage all events that are interesting to students.
 
 ## Main concepts and relations
 ---
@@ -203,6 +203,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
+The API can be used in a website, e.g. a student guild, to show an event calendar and also add the guild's events to the event system. The website makes an API call to get the events. There can also be a form to submit new events to the system.
+
+Another use case is a mobile application which shows all events and can be used to manage them. This application would use all features that will be implemented in the API: viewing, filtering and creating events and editing event details.
 
 
 ## Related work
