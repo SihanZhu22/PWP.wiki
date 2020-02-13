@@ -111,10 +111,30 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|ID|Int||PK||| 
+|Name|String|128|||| 
+|Password|String|128|||| 
+|Email|String|128|||| 
+|Location|String|128|||| 
+|Notifications|Bool|||Whether the users want to receive notifications.|| 
+|Following|String||FK, Integers separated by comma||Events.ID| 
 
+Events
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|ID|Int||PK||| 
+|Name|String|128|||| 
+|Time|Datetime||||| 
+|Description|String|320|||| 
+|Location|String|128|||| 
+
+Organizations
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|ID|int||PK|Unique|| 
+|Name|String|128|||| 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
