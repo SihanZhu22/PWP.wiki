@@ -147,6 +147,8 @@ Association
  
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+![](https://i.imgur.com/7OX16nw.png)
+
 ## Database implementation
 ---
 <details>
