@@ -117,7 +117,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |Email|String|128|||| 
 |Location|String|128|||| 
 |Notifications|Bool|||Whether the users want to receive notifications.|| 
-|Following|String||FK, Integers separated by comma||Events.ID| 
+|Following|String|256|FK, Integers separated by commas||Events.ID| 
 
 Events
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -134,7 +134,8 @@ Organizations
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|int||PK|Unique|| 
-|Name|String|128|||| 
+|Name|String|128||||
+ 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
