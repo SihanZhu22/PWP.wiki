@@ -113,7 +113,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK||| 
 |Name|Varchar|128|||| 
-|Password|Varchar|128|||| 
+|PWDhash|Varchar|128|||| 
 |Email|Varchar|128|||| 
 |Location|Varchar|128|||| 
 |Notifications|Bool|||Whether the users want to receive notifications.|| 
@@ -127,7 +127,8 @@ Events
 |Name|Varchar|128|||| 
 |Time|Datetime||||| 
 |Description|Varchar|255|||| 
-|Location|Varchar|128|||| 
+|Location|Varchar|128||||
+|Organization|Integer|128||||
 
 Organizations
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -135,6 +136,14 @@ Organizations
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK|Unique|| 
 |Name|Varchar|128||||
+
+Association
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|ID|Int||PK|Unique|| 
+|User|Integer||FK||User.ID|
+|Organization|Integer||||Organization.ID|
  
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
