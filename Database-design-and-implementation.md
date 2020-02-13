@@ -143,7 +143,7 @@ Association
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK|Unique|| 
 |User|Integer||FK||User.ID|
-|Organization|Integer||||Organization.ID|
+|Organization|Integer||FK||Organization.ID|
  
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
