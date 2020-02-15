@@ -127,7 +127,7 @@ Events
 |Time|Datetime||||| 
 |Description|Varchar|255|||| 
 |Location|Varchar|128||||
-|Organization|Integer|128||||
+|Organization|Integer|128|||Organization.ID|
 
 Organizations
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
