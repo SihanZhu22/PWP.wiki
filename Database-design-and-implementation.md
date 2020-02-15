@@ -286,6 +286,6 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Documentation|Teamwork|2 h| 
+|Design and documentation|Teamwork|2 h| 
 |Coding|Teamwork|3,25 h| 
 |Testing|Teamwork|2 h| 
