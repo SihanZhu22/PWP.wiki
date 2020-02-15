@@ -112,10 +112,10 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK||| 
-|Name|Varchar|128|||| 
-|PWDhash|Varchar|128|||| 
-|Email|Varchar|128|||| 
-|Location|Varchar|128|||| 
+|Name|Varchar|128 characters|||| 
+|PWDhash|Varchar|128 characters|||| 
+|Email|Varchar|128 characters|||| 
+|Location|Varchar|128 characters|||| 
 |Notifications|Bool|||Whether the users want to receive notifications.|| 
 
 Events
@@ -123,11 +123,11 @@ Events
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK||| 
-|Name|Varchar|128|||| 
+|Name|Varchar|128 characters|||| 
 |Time|Datetime||||| 
-|Description|Varchar|255|||| 
-|Location|Varchar|128||||
-|Organization|Integer|128|||Organization.ID|
+|Description|Varchar|255 characters|||| 
+|Location|Varchar|128 characters||||
+|Organization|Integer|128 characters|||Organization.ID|
 
 Organizations
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
