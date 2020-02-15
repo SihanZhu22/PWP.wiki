@@ -117,7 +117,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |Email|Varchar|128|||| 
 |Location|Varchar|128|||| 
 |Notifications|Bool|||Whether the users want to receive notifications.|| 
-|Following|Varchar|255|FK, Integers separated by commas||Events.ID| 
 
 Events
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -137,13 +136,19 @@ Organizations
 |ID|Int||PK|Unique|| 
 |Name|Varchar|128||||
 
-Association
+Associations (helper table)
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Int||PK|Unique|| 
-|User|Integer||FK||User.ID|
-|Organization|Integer||FK||Organization.ID|
+|User|Int||PK, FK||User.ID|
+|Organization|Int||PK, FK||Organization.ID|
+
+Following (helper table)
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|User|Int||PK, FK||User.ID|
+|Event|Int||PK, FK||Event.ID|
  
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
