@@ -287,5 +287,6 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Design and documentation|Teamwork|2 h| 
-|Coding|Teamwork|3,25 h| 
+|Implementation|Teamwork|3,25 h| 
+|Implementation|Mirko|1,25 h| 
 |Testing|Teamwork|2 h| 
