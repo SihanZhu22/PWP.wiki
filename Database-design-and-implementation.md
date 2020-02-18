@@ -116,7 +116,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |PWDhash|Varchar|128 characters|||| 
 |Email|Varchar|128 characters|||| 
 |Location|Varchar|128 characters|||| 
-|Notifications|Bool|||Whether the users want to receive notifications.|| 
+|Notifications|Integer|||Whether the users want to receive notifications (0 = false, 1 = true).|| 
 
 Events
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -152,7 +152,7 @@ Following (helper table)
  
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![](https://i.imgur.com/X31CzW1.png)
+![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/relations.png)
 
 ## Database implementation
 ---
