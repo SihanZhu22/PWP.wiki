@@ -164,7 +164,7 @@ Entities:
 * Organization information: name, description, photos...
 * Event details : Location, time, tickets, etc.
 
-![](https://i.ibb.co/dMBvyK6/Untitled-Diagram.png)
+![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/concepts.png)
 
 ## API uses
 ---
