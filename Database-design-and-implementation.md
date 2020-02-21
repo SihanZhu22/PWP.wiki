@@ -288,8 +288,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |:------: |:----------:|:----------------:|
 |Design and documentation|Teamwork|2 h| 
 |Implementation|Teamwork|3,25 h| 
-|Implementation|Mirko|4 h| 
+|Implementation|Mirko|4 h|
 |Testing|Teamwork|2 h| 
-|Testing|Mirko|2 h|
-|Testing|Xin|FIX|
+|Testing|Mirko|2,5 h|
+|Testing|Xin|2,5 h|
 |Testing|Sihan|FIX|
