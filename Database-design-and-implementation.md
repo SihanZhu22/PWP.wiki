@@ -291,5 +291,5 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |Implementation|Mirko|4 h|
 |Testing|Teamwork|2 h| 
 |Testing|Mirko|2,5 h|
-|Testing|Sihan|1 h|
+|Testing|Sihan|2 h|
 |Testing|Xin|2,5 h|
