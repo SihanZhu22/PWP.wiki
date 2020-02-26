@@ -169,11 +169,28 @@ ___
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Users|X|||X|| 
 |User|X|X|||X| 
-|Urser's Organizations|X|||||  
+|User's Organizations|X|||||  
 |Events|X|||X||  
 |Event|X|X|||X| 
 |Organizations|X|||X||  
 |Organization|X|X|||X|  
+
+* A GET request to the URL /users/ lists all users.
+* A POST request to the URL /users/ creates a new instance of a user.
+* A GET request to the URL /users/{user} gets the user's name, email, location and notification setting.
+* A PUT request to the URL /users/{user} edits the user's name, email, location and notification setting (the same data is posted from the client if no modifications are made).
+* A DELETE request to the URL /users/{user} deletes the user.
+* A GET request to the URL /user/{user}/organization lists the organizations the user is associated with.
+* A GET request to the URL /events/ lists all events.
+* A POST request to the URL /events/ creates a new event.
+* A GET request to the URL /events/{event} gets the event name, time, description, location and organizer (organization, not the user).
+* A PUT request to the URL /events/{event} edits the event name, time, description, location and organizer (the same data is posted from the client if no modifications are made). The user has to be the event's creator.
+* A DELETE request to the URL /events/{event} deletes the event.
+* A GET request to the URL /organizations/ lists all organizations.
+* A POST request to the URL /organizations/ creates a new organization.
+* A GET request to the URL /organizations/{organization} gets the organization's name.
+* A POST request to the URL /organizations/{organization} edits the organization's name.
+* A DELETE request to the URL /organizations/{organization} deletes the organization.
 
 
 ## API design
