@@ -115,8 +115,8 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
+|Resource name|Resource url|Resource description|
+|-------------|------------|--------------------|
 |Resource Name 1|/api/users/||
 |Resource Name 2|/api/users/{user}/||
 |Resource Name 3|/api/users/{user}/organizations/||
