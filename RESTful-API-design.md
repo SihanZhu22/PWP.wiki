@@ -316,10 +316,16 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
+
 In our Events API, we think our API meets REST principles
 
 Addressability: The access of resources is by url. The url for each resourse has been shown as the first table. For example, we can access resource user item by api/users/{user}/. If we want to access the information of the user whose id is test-user, we can get it from the url api/users/test-user/.
 
+Uniform interface: 
+
+Connectedness: 
+
+Statlessness: 
 
 
 ## Resources allocation
