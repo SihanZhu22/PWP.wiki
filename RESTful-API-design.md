@@ -117,13 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |Resource name|Resource url|Resource description|
 |-------------|------------|--------------------|
-|Resource Name 1|/api/users/||
-|Resource Name 2|/api/users/{user}/||
-|Resource Name 3|/api/users/{user}/organizations/||
-|Resource Name 4|/api/events/||
-|Resource Name 5|/api/events/{event}||
-|Resource Name 6|/api/organizations||
-|Resource Name 7|/api/organizations/{organization}||
+|Users|/api/users/|All users|
+|User|/api/users/{user}/|Specific user|
+|User's Organizations|/api/users/{user}/organizations/|Organizations the user belongs to|
+|Events|/api/events/|All events|
+|Event|/api/events/{event}|Specific event|
+|Organizations|/api/organizations|All organizations|
+|Organization|/api/organizations/{organization}|Specific organization|
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -167,12 +167,13 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|Users|X|||X|| 
+|User|X|X|||X| 
+|Urser's Organizations|X|||||  
+|Events|X|||X||  
+|Event|X|X|||X| 
+|Organizations|X|||X||  
+|Organization|X|X|||X|  
 
 
 ## API design
