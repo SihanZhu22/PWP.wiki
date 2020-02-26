@@ -117,9 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|Resource Name 1|/api/users/||
+|Resource Name 2|/api/users/{user}/||
+|Resource Name 3|/api/users/{user}/organizations/||
+|Resource Name 4|/api/events/||
+|Resource Name 5|/api/events/{event}||
+|Resource Name 6|/api/organizations||
+|Resource Name 7|/api/organizations/{organization}||
 
 :pencil2: *Draw here your state machine diagram*
 
