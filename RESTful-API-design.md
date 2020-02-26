@@ -284,7 +284,7 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 </details>
 
 ---
-
+Addressability: The access of resource is by url. The url for each resourse has been shown as the first table. For example, we can access resourse user item by api/users/{user}/. If we want access the information of user whose id is test-user, we can get it from the url api/users/test-user/.
 ---
 <details>
 <summary>
