@@ -323,7 +323,7 @@ Addressability: The access of resources is by url. The url for each resourse has
 
 Uniform interface: 
 
-Connectedness: 
+Connectedness: For most resources, we can get it from others. All resources are linked together;  For example, we can find all the organizations' sets and information for the event items by the user, and we can 
 
 Statlessness: 
 
