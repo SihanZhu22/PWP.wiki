@@ -325,7 +325,7 @@ Uniform interface:
 
 Connectedness: For most resources, we can get it from others. All resources are linked together;  For example, we can find all the events' sets and information for the event items by the user, and we can 
 
-Statlessness: 
+Statlessness:  In our API, we never store users' states in our session and our API has a separate interface. When the user sends a request, the request should include the statement of itself. It means we can use different servers to solve the request of each user when we get a new request. All the requested URLs are sufficient to be served without depending on previous requests.
 
 
 ## Resources allocation
