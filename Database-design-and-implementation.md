@@ -108,6 +108,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+User
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -133,7 +134,7 @@ Organizations
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Int||PK|Unique|| 
+|ID|Int||PK||| 
 |Name|Varchar|128||||
 
 Associations (helper table)
