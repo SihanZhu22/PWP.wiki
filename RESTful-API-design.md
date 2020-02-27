@@ -331,7 +331,7 @@ Statlessness:  In our API, we never store users' states in our session and our A
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Resources and relations, uniform interface|Mirko and Sihan|1 hour| 
+|API design (Introduction)|Sihan|15 min| 
 |||| 
 |||| 
