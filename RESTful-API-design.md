@@ -335,5 +335,6 @@ Statlessness:  In our API, we never store users' states in our session and our A
 |:------: |:----------:|:----------------:|
 |Resources and relations, uniform interface|Mirko and Sihan|1 hour| 
 |API design (Introduction)|Sihan|15 min| 
+|API design|Mirko|2.5 h| 
 |API design|Xin|1.5 h| 
-|REST conformance|XIn|1 h| 
+|REST conformance|Xin|1 h| 
