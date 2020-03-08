@@ -324,9 +324,9 @@ In our Events API, we think our API meets REST principles
 
 Addressability: The access of resources is by url. The url for each resourse has been shown as the first table. For example, we can access resource user item by api/users/{user}/. If we want to access the information of the user whose id is test-user, we can get it from the url api/users/test-user/.
 
-Uniform interface: 
+Uniform interface: At First, for the modification of resourses, we can add action GET/PUT/POST/DELETE in HTTP protocol. And then, we transfer text through JSON format. Finally, we use HTTP Status Code to transfer statement of server. For example, we use the code 200 to represent success.
 
-Connectedness: For most resources, we can get it from others. All resources are linked together;  For example, we can find all the events' sets and information for the event items by the user, and we can 
+Connectedness: For most resources, we can get it from others. All resources are linked together;  For example, we can find all the events' sets and information for the event items by the user, and we can also get the user from the users through the Email or ID.
 
 Statlessness:  In our API, we never store users' states in our session and our API has a separate interface. When the user sends a request, the request should include the statement of itself. It means we can use different servers to solve the request of each user when we get a new request. All the requested URLs are sufficient to be served without depending on previous requests.
 
