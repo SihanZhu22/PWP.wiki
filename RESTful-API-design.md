@@ -127,6 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
+![](https://i.imgur.com/2vDgibE.png)
 
 
 ## Uniform interface
@@ -335,6 +336,6 @@ Statlessness:  In our API, we never store users' states in our session and our A
 |:------: |:----------:|:----------------:|
 |Resources and relations, uniform interface|Mirko and Sihan|1 hour| 
 |API design (Introduction)|Sihan|15 min| 
-|API design|Mirko|2.5 h| 
+|API design|Mirko|3.5 h| 
 |API design|Xin|1.5 h| 
 |REST conformance|Xin|1 h| 
