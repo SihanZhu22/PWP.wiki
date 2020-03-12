@@ -92,6 +92,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: *Write here your description*
+Do you find it exhausting and troubling to go to differnt websites and apps to get or post information on new events? The issues can be easily solved by the event API. With our API, the client can simply extract and edit the information about all the interesting events in the university. Therefore, people's time and energy are saved.
 
 The Events API collects all interesting events for university students in one place. A new event can be created using the API in addition to viewing events. Only events that are relevant for the client application or user can be displayed using filters.
 
