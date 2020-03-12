@@ -169,7 +169,7 @@ Relationships:
 * Events are posted by users but belong to organizations.
 * Therefore, there are many-to-many relationships among user, event and organization.
 
-![](https://ibb.co/0B5LLP3)
+![](https://i.postimg.cc/8PL7YmLz/Untitled-Diagram.png)
 
 ## API uses
 ---
@@ -213,6 +213,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 The API can be used in a website, e.g. a student guild, to show an event calendar and also add the guild's events to the event system. The website makes an API call to get the events. There can also be a form to submit new events to the system.
 
 Another use case is a mobile application which shows all events and can be used to manage them. This application would use all features that will be implemented in the API: viewing, filtering and creating events and editing event details.
+
+Additionally, it also can be used as a function of Tuudo. Students and staff could register as users, and use all features of the API.
+
+Another potential client application could be an Desktop software. It can be just for viewing all the events or searching event by date or organizations. Or it can include all aspects of the API.
 
 
 ## Related work
