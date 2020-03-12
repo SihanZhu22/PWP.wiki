@@ -276,3 +276,4 @@ In the Google Calendar API, the user is also able to create and delete calendars
 |API uses|Mirko|0.25 h| 
 |Related work|Xin Shu|0.5 h| 
 |Team work|Everyone|0.5 h|
+|Modify the page according to meeting notes|Sihan|1 h|
