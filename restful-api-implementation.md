@@ -211,7 +211,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation except for testing|Sihan|9h| 
-|||| 
+|Implementation and testing|XinShu|6h| 
 |||| 
 |||| 
 
