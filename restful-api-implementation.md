@@ -212,7 +212,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 |Implementation except for testing|Sihan|9h| 
 |Implementation and testing|XinShu|6h| 
-|||| 
+|Implementation and testing|teamwork|3h| 
 |||| 
 
 
