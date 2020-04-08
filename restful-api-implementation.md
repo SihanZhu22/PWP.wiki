@@ -74,7 +74,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: |** ** | **GET**|**PUT**|**PATCH**|**POST** | **DLEETE**|
+:pencil2: 
+|** ** | **GET**|**PUT**|**PATCH**|**POST** | **DLEETE**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK||| 
