@@ -75,15 +75,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: 
-|** ** | **GET**|**PUT**|**PATCH**|**POST** | **DLEETE**|
+| | **GET**|**PUT**|**PATCH**|**POST** | **DLEETE**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Int||PK||| 
-|Name|Varchar|128 characters|||| 
-|PWDhash|Varchar|128 characters|||| 
-|Email|Varchar|128 characters|||| 
-|Location|Varchar|128 characters|||| 
-|Notifications|Integer|||Whether the users want to receive notifications (0 = false, 1 = true).|| 
+|EventCollection|√|||√||
+|EventItem||√|||√| 
+|OrgCollection||||√|| 
+|OrgItem|√|√|||√| 
+|Relation-User-Event|√||||| 
+|Relation-User-Org|√||||| 
+|UserCollection|√|||√|| 
+|UserItem|√|√||||
 
 
 ## Resources implementation
