@@ -114,7 +114,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: 
+
 ![](https://i.postimg.cc/rpP3Kh1C/Client-application-description.png)
 
 ## Client design
