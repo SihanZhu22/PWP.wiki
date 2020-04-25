@@ -81,8 +81,10 @@ A list of all implemented resources. Consider that not all resources that you ha
 |EventItem||√|||√| 
 |OrgCollection||||√|| 
 |OrgItem|√|√|||√| 
-|Relation-User-Event|√||||| 
-|Relation-User-Org|√||||| 
+|EventsByUser|√||||| 
+|UsersByEvent|√||||| 
+|UsesrOfOrg|√||||| 
+|OrgsByUser|√||||| 
 |UserCollection|√|||√|| 
 |UserItem|√|√||||
 
@@ -210,7 +212,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation except for testing|Sihan|9h| 
+|RESTful API implementation|Sihan|24h| 
 |Implementation and testing|XinShu|6h| 
 |Implementation and testing|teamwork|3h| 
 |||| 
