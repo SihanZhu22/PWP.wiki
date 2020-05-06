@@ -79,7 +79,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |EventCollection|√|||√||
 |EventItem||√|||√| 
-|OrgCollection||||√|| 
+|OrgCollection|√|||√|| 
 |OrgItem|√|√|||√| 
 |EventsByUser|√||||| 
 |UsersByEvent|√||||| 
