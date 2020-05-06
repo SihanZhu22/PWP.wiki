@@ -93,7 +93,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-Do you find it exhausting and troubling to go to differnt websites and apps to get or post information on new events? The issues can be easily solved by the event API. By combining all the event resources into one, people's time and energy are saved.
+Isn't it exhausting and troubling to go to differnt websites and apps to get or post information on new events in the university? The issues can be easily solved by the event API. By combining all the event resources into one, people's time and energy are saved.
 
 The Events API collects all interesting events for university students in one place. A new event can be created using the API in addition to viewing events. Only events that are relevant for the client application or user can be displayed using filters.
 
@@ -165,9 +165,11 @@ Entities:
 * Photos
 
 Relationships:
-* Users can follow events and join organizations.
-* Events are posted by users but belong to organizations.
-* Therefore, there are many-to-many relationships among user, event and organization.
+* Users can follow events and join organizations. They can post events on behalf of organizations.
+* Events belongs to organizations. An organization can have many events, and an event only belongs to one organization.
+* A user can be associated with organizations, meanwhile an organization can have many users.
+* A user can follow many events, meanwhle an events can be followed by many users.
+* Therefore, there are many-to-many relationships between user-event and user-organization.
 
 ![](https://i.postimg.cc/8PL7YmLz/Untitled-Diagram.png)
 
@@ -214,9 +216,9 @@ The API can be used in a website, e.g. a student guild, to show an event calenda
 
 Another use case is a mobile application which shows all events and can be used to manage them. This application would use all features that will be implemented in the API: viewing, filtering and creating events and editing event details.
 
-Additionally, it also can be used as a function of Tuudo. Students and staff could register as users, and use all features of the API.
+Additionally, it also can be used as a function of Tuudo. Students and staff can be automatically registered as users. They can view and search interesting  events in the Tuudo section.
 
-Another potential client application could be an Desktop software. It can be just for viewing all the events or searching event by date or organizations. Or it can include all aspects of the API.
+Another potential client application could be an PC software about students' life. The software is originally used for students in the same university to chat and share photos online. But with the API, they can talk about what events they are going to as well, so their friends and classmates could join them. The software only need to get all the events from the API.
 
 
 ## Related work
