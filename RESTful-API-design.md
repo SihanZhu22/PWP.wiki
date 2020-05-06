@@ -119,11 +119,14 @@ You can get a maximum of 2.5 points after completing this section.
 |-------------|------------|--------------------|
 |Users|/api/users/|All users|
 |User|/api/users/{user}/|Specific user|
-|User's Organizations|/api/users/{user}/organizations/|Organizations the user belongs to|
+|Organizations by User|/api/users/{user}/organizations/|Organizations the user belongs to|
+|Events by User|/api/users/{user}/events/|Events that the user are following|
 |Events|/api/events/|All events|
 |Event|/api/events/{event}|Specific event|
+|Users by Event| /api/events/{event}/users/|All users that follows the event|
 |Organizations|/api/organizations|All organizations|
 |Organization|/api/organizations/{organization}|Specific organization|
+|Users of Organizations|/api/orgs/{org}/users/|All users that belong to the organization|
 
 :pencil2: *Draw here your state machine diagram*
 
