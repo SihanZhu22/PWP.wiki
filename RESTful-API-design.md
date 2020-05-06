@@ -130,7 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![](https://i.imgur.com/2vDgibE.png)
+![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/state_machine.png)
 
 
 ## Uniform interface
