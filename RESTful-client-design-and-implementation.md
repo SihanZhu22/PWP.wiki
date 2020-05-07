@@ -158,13 +158,13 @@ You can get a maximum of 1.5 points in this section:
 ### Screen workflow
 
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
-![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_new_event.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_edit_event.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_edit_user.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_add_org.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_edit_org.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_sign_up.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_sign_in.png)
 
 ---
 <details>
