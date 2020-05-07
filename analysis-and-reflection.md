@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *The situation will be better if we fix the issues right after the meeting and before the next deadline, so we don't need to go back and forth to fix the previous errors. *
 
 
 
@@ -154,7 +154,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *The easiest things of this course: Understand the concept and knowledge. Understand the codes in the exercise. 
+The hardest things of this course: Fix errors in the implementation.*
 
 
 
@@ -192,13 +193,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *The course is very well-put and useful. But for beginners in web programming it's still very challenging to understand what's going on. I would prefer if the exercise is easier and contains more instructions so that it won't be too difficult to move on from one task to another. Sometimes the exercise is even harder than the project.*
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|All|Sihan|40 min|
 |||| 
 |||| 
 |||| 
