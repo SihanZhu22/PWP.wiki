@@ -112,7 +112,7 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
-![](https://i.postimg.cc/rpP3Kh1C/Client-application-description.png)
+![](https://i.postimg.cc/3Jngvtnj/Client-Design.png)
 
 We implement 5 different functions and 4 methods including post, put, post and delete in this client. We also implement the identification things by log in and log out. The client can add user, get user and delete user after logging in.
 
