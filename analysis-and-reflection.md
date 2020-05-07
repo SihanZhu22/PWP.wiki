@@ -115,7 +115,8 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *The situation will be better if we fix the issues right after the meeting and before the next deadline, so we don't need to go back and forth to fix the previous errors. *
+:pencil2: *The situation will be better if we fix the issues right after the meeting and before the next deadline, so we don't need to go back and forth to fix the previous errors.*
+
 
 
 
@@ -199,7 +200,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Sihan|40 min|
+|All|Sihan|0.5h|
 |||| 
 |||| 
 |||| 
