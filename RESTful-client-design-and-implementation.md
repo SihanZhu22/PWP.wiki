@@ -153,7 +153,18 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/client_screens.png)
+
 ### Screen workflow
+
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
 
 ---
 <details>
@@ -189,6 +200,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+
+![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/client_screens.png)
 
 ## Client implementation
 
