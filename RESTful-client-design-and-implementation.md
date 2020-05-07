@@ -153,10 +153,6 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
-![](https://raw.githubusercontent.com/SihanZhu22/PWP/master/doc/client_screens.png)
-
-### Screen workflow
-
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_events.png)
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_new_event.png)
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_edit_event.png)
@@ -166,6 +162,7 @@ You can get a maximum of 1.5 points in this section:
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_sign_up.png)
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/mockups/client_sign_in.png)
 
+### Screen workflow
 ---
 <details>
 <summary>
