@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *We would like to add login to the client application. Any user can change the events freely now. But the idea is if a user is a member of the organization that has the event, he/she can make changes to the event. And we hope to have the constraint written in the client, which means that the user's privilige to edit/delete events are given by clients. Once the client have login, we can add the restriction.*
 
 
 
