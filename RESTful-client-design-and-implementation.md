@@ -114,7 +114,7 @@ You can get a maximum of 2.0 points in this section:
 
 ![](https://i.postimg.cc/tR3NF05x/Client-Design.png)
 
-We implement 5 different functions and 4 methods including post, put, post and delete in this client. We also implement the identification things by log in and log out. The client user can view the events and sign up and user can get user and delete user after logging in. The client organization can add event, get event and delete event. Users can follow the organization to implement these functions.
+We implement 5 different functions and 4 methods including post, put, post and delete in this client. We also implement the identification things by log in and log out. The client user can view the events and sign up and user can get user and delete user after logging in. The client organization can add and edit the organization. Besides, organization can add event, get event and delete event. Users can follow the organization to implement these functions.
 
 ## Client design
 ### GUI layout
