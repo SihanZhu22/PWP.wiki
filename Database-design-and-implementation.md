@@ -135,7 +135,7 @@ Organizations
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Int||PK||| 
-|Name|Varchar|128||||
+|Name|Varchar|128||Unique||
 
 Associations (helper table)
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
