@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *We would like to add login to the client application. Any user can change the events freely now. But the idea is if a user is a member of the organization that has the event, he/she can make changes to the event. And we hope to have the constraint written in the client, which means that the user's privilige to edit/delete events are given by clients. Once the client have login, we can add the restriction.*
+:pencil2: We would like to add login to the client application. Any user can change the events freely now. But the idea is if a user is a member of the organization that has the event, he/she can make changes to the event. And we hope to have the constraint written in the client, which means that the user's privilige to edit/delete events are given by clients. Once the client have login, we can add the restriction. Filtering events, pagination and showing organization name instead of ID should be implemented.
 
 
 
@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *The situation will be better if we fix the issues right after the meeting and before the next deadline, so we don't need to go back and forth to fix the previous errors.*
+:pencil2: The situation will be better if we fix the issues right after the meeting and before the next deadline, so we don't need to go back and forth to fix the previous errors. Meeting often even if there's no progress is very important as it helps to keep up with work that needs to be done. Work should start as early as possible as there will be more issues to be fixed than you anticipated.
 
 
 
@@ -155,8 +155,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *The easiest things of this course: Understand the concept and knowledge. Understand the codes in the exercise. 
-The hardest things of this course: Fix errors in the implementation.*
+:pencil2: The easiest things of this course: Understand the concept and knowledge. Understand the codes in the exercise. 
+The hardest things of this course: Fix errors in the implementation. Grasp the big picture in the exercises, not just focusing on snippets of code.
 
 
 
@@ -194,14 +194,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *The course is very well-put and useful. But for beginners in web programming it's still very challenging to understand what's going on. I would prefer if the exercise is easier and contains more instructions so that it won't be too difficult to move on from one task to another. Sometimes the exercise is even harder than the project.*
+:pencil2: The course is very well-put and useful. But for beginners in web programming it's still very challenging to understand what's going on. I would prefer if the exercise is easier and contains more instructions so that it won't be too difficult to move on from one task to another. Sometimes the exercise is even harder than the project. Project work is also easier because you know what you want to do and there's less "guessing".
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |All|Sihan|0.5h|
-|||| 
+|All|Mirko|0.5h| 
 |||| 
 |||| 
 |||| 
