@@ -276,11 +276,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/client.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/post_event.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/posted_event.png)
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Teamwork|Everyone|6,75 h| 
+|Client implementation|Mirko & Sihan|1,25 h| 
+|Client implementation|Mirko|9 h| 
