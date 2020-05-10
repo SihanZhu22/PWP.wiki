@@ -201,7 +201,7 @@ Make sincere comments about the course. How this course could be improved? What 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |All|Sihan|0.5h|
-|All|Mirko|0.5h| 
+|All|Mirko|0.25h| 
 |||| 
 |||| 
 |||| 
