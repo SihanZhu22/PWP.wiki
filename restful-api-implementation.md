@@ -213,7 +213,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |RESTful API implementation|Sihan|24h|
-|RESTful API testing|Sihan|3.5h| 
+|RESTful API testing|Sihan|9.5h| 
 |Implementation and testing|XinShu|6h| 
 |Implementation and testing|teamwork|3h| 
 |||| 
