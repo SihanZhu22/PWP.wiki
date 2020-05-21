@@ -279,10 +279,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/events.png)
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/post_event.png)
 ![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/posted_event.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/edit_event.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/event_saved.png)
+![](https://github.com/SihanZhu22/PWP/blob/master/doc/screenshots/event_deleted.png)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Teamwork|Everyone|6,75 h| 
 |Client implementation|Mirko & Sihan|1,25 h| 
-|Client implementation|Mirko|9 h| 
+|Client implementation|Mirko|11 h| 
